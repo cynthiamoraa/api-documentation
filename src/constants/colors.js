@@ -38,6 +38,7 @@ export const C = {
 // Category dot colours (used in sidebar)
 export const CATEGORY_COLORS = {
   all: "#6366f1",
+  uptime: "#34d399",
   connect: "#34d399",
   email: "#818cf8",
   domains: "#fbbf24",

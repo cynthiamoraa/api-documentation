@@ -5,6 +5,7 @@ import { CATEGORIES } from "./constants/endpoints";
 import { Header } from "./components/layout/Header";
 import { Sidebar } from "./components/layout/Sidebar";
 import { Toast } from "./components/ui/Toast";
+import { UptimeSection } from "./components/sections/UptimeSection";
 import { ConnectionsSection } from "./components/sections/ConnectionsSections"
 import { EmailSection } from "./components/sections/EmailSection";
 import { DomainsSection } from "./components/sections/DomainsSection";
@@ -141,6 +142,7 @@ export default function App() {
 
           {/* Section content */}
           <div className="px-10 py-10 max-w-[960px] space-y-16">
+            {sectionVisible("uptime") && <UptimeSection />}
             {sectionVisible("connect") && (
               <ConnectionsSection showToast={showToast} />
             )}

@@ -1,7 +1,8 @@
 // src/constants/endpoints.js
 
 export const CATEGORIES = [
-  { id: "all", label: "All APIs", count: 21 },
+  { id: "all", label: "All APIs", count: 23 },
+  { id: "uptime", label: "Status & Uptime", count: 2 },
   { id: "connect", label: "Account Connections", count: 4 },
   { id: "email", label: "Hosted Email", count: 3 },
   { id: "domains", label: "Domains", count: 3 },
@@ -12,6 +13,8 @@ export const CATEGORIES = [
 ];
 
 export const NAV_ITEMS = [
+  { method: "GET", path: "/status", cat: "uptime" },
+  { method: "GET", path: "/status/history", cat: "uptime" },
   { method: "POST", path: "/auth/google", cat: "connect" },
   { method: "POST", path: "/auth/outlook", cat: "connect" },
   { method: "POST", path: "/auth/linkedin", cat: "connect" },
@@ -36,6 +39,7 @@ export const NAV_ITEMS = [
 
 // Maps category id → DOM section id
 export const SECTION_MAP = {
+  uptime: "uptime",
   connect: "connect",
   email: "email",
   domains: "domains",
