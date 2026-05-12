@@ -12,7 +12,7 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import { C } from "../../constants/colors";
-import { SectionHeader } from "../layout/SectionHeader";
+import { SectionHeader } from "../sections/SectionHeader";
 import { isMockMode } from "../../utils/apiClient";
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -222,6 +222,7 @@ const INCIDENT_STATUS_COLORS = {
 function MetricCard({ label, value, sub }) {
   return (
     <div
+      id="section-uptime"
       className="rounded-xl p-4"
       style={{ background: C.bgCard, border: `1px solid ${C.border}` }}
     >
